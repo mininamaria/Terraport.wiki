@@ -1,0 +1,3 @@
+Welcome to the Terraport wiki!
+This project's objective is creating a _hardware and software system_ consisting of an _application_ and _devices_ based on ESP8266.
+_Robotics and IoT_ can obviously be attributed to the main directions of electronics' development. However, there is _no easy to learn standardized technology_ to implement similar devices. E.g. Android Open Accessory (AOA) supports connecting devices only via USB and Bluetooth. _Terraport_ is an attempt _to implement a protocol_ for the _exchange of_ mobile device _data_ on the Android OS and a _microcontroller with WiFi support_.
